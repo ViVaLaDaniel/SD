@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NutriPlan - Программа 'Фитнес'</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Lato:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="product-page">
+        <div class="product-gallery">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1780&q=80" alt="Пример блюда из программы 'Фитнес'">
+        </div>
+
+        <div class="product-calculator">
+            <header class="calculator-header">
+                <h1>Программа питания 'Фитнес'</h1>
+                <p>Идеальный баланс для поддержания формы и достижения спортивных результатов. Начните свой путь к здоровью уже сегодня!</p>
+            </header>
+
+            <form id="nutriplan-form">
+                <!-- Step 1: Calories -->
+                <fieldset class="form-step">
+                    <legend>1. Калорийность</legend>
+                    <div class="options-group">
+                        <label>
+                            <input type="radio" name="calories" value="1500" data-modifier="0" checked>
+                            <span class="option-card">1500 ккал</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="calories" value="1800" data-modifier="200">
+                            <span class="option-card">1800 ккал</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="calories" value="2200" data-modifier="400">
+                            <span class="option-card">2200 ккал</span>
+                        </label>
+                    </div>
+                </fieldset>
+
+                <!-- Step 2: Meals per Day -->
+                <fieldset class="form-step">
+                    <legend>2. Количество приемов пищи</legend>
+                    <div class="options-group">
+                        <label>
+                            <input type="radio" name="meals" value="3" data-modifier="0" checked>
+                            <span class="option-card">3</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="meals" value="4" data-modifier="200">
+                            <span class="option-card">4</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="meals" value="5" data-modifier="400">
+                            <span class="option-card">5</span>
+                        </label>
+                    </div>
+                </fieldset>
+
+                <!-- Step 3: Duration -->
+                <fieldset class="form-step">
+                    <legend>3. Продолжительность</legend>
+                    <div class="options-group">
+                        <label>
+                            <input type="radio" name="duration" value="5" checked>
+                            <span class="option-card">5 дней</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="duration" value="7">
+                            <span class="option-card">7 дней</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="duration" value="14">
+                            <span class="option-card">14 дней</span>
+                        </label>
+                         <label>
+                            <input type="radio" name="duration" value="30">
+                            <span class="option-card">30 дней</span>
+                        </label>
+                    </div>
+                </fieldset>
+
+                <!-- Step 4: Extras -->
+                <fieldset class="form-step">
+                    <legend>4. Дополнительно</legend>
+                    <div class="options-group">
+                        <label>
+                            <input type="checkbox" name="extras" value="cutlery" data-modifier="50">
+                            <span class="option-card">Столовые приборы</span>
+                        </label>
+                        <label>
+                            <input type="checkbox" name="extras" value="detox" data-modifier="150">
+                            <span class="option-card">Детокс-напиток</span>
+                        </label>
+                    </div>
+                </fieldset>
+            </form>
+
+            <div class="price-display">
+                <div class="price-item">
+                    <span>Цена за день:</span>
+                    <span id="price-per-day">1000 ₽</span>
+                </div>
+                <div class="price-total">
+                    <span>Итоговая стоимость:</span>
+                    <span id="total-price">5000 ₽</span>
+                </div>
+            </div>
+
+            <button type="submit" form="nutriplan-form" class="cta-button">Оформить заказ</button>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
